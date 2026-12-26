@@ -1,0 +1,9 @@
+# TDD red run (tests + manifest present, module not yet implemented)
+# date(UTC): 2026-12-26T07:52:36Z
+# command: PYTHONPATH=src:<acps-refactored>/src python -m pytest -o addopts= -q
+    import acps_connector_taskmaster as connector_module
+E   ModuleNotFoundError: No module named 'acps_connector_taskmaster'
+=========================== short test summary info ============================
+ERROR tests/test_taskmaster_connector.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.06s

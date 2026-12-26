@@ -1,0 +1,24 @@
+{
+  "schema": "acps-r-connector/v0.2",
+  "api_version": "acps-r-connector-api/v0.2",
+  "connector_id": "pilotdeck.taskmaster",
+  "version": "0.1.0",
+  "entrypoint": "acps_connector_taskmaster:CONNECTOR",
+  "provider_aic": "1.2.156.3088.1.1.34C2.478BDF.3GF546.0JU4",
+  "capabilities": [
+    {
+      "id": "pilotdeck.taskmaster.status",
+      "title": "TaskMaster 状态",
+      "description": "原生读取 TaskMaster 本地 .taskmaster 配置与任务状态（TASKMASTER_HOME），或已配置的本地只读 HTTP 状态端点（TASKMASTER_API_URL）；返回任务统计、任务摘要与告警，不启动 TaskMaster 进程或协议服务。",
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "allowed_purposes": ["tool-invocation", "task-status"],
+      "max_data_class": "internal",
+      "allow_raw_sensitive": false,
+      "retention_days": 30
+    }
+  ]
+}
